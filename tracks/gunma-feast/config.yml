@@ -1,0 +1,9 @@
+# Gunma ～宴～: 緑の森の中で焚き火を囲む宴
+style: neon
+color: "#ffb347"        # 焚き火の暖色（スペクトラムが炎）
+title: "Gunma ～宴～"
+bg: tracks/gunma-feast/bg_forest.jpg
+bg-dim: 0.9
+size: 1920x1080
+fps: 30
+glow: 1.2

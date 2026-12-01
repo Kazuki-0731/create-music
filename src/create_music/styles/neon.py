@@ -15,7 +15,7 @@ class NeonStyle:
         self.W, self.H, self.fps, self.args = W, H, fps, args
         self.col = hex_to_bgr(args.color)
         self.dim = tuple(int(c * 0.55) for c in self.col)
-        self.U = H / 1080
+        self.U = min(W, H) / 1080
         rng = np.random.default_rng(7)
         self.NP = 0 if args.no_particles else 140
         self.p_ang = rng.uniform(0, 2 * np.pi, self.NP)

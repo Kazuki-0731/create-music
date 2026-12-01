@@ -25,11 +25,12 @@ venv/
 *.mkv
 *.webm
 
-# --- tracks/ 配下のレンダリング結果 ---
+# --- tracks/ 配下のレンダリング結果・生素材 ---
 tracks/**/out/
 tracks/**/source.*
+tracks/**/references/   # AI生成の参考画像など、生素材はコミットしない
 
-# --- 大きな素材（必要なら LFS 検討） ---
+# --- 大きな素材（成果物JPG/MP4は LFS で管理: .gitattributes 参照）---
 assets/overlays/*.mov
 assets/fonts/*.ttf
 assets/fonts/*.ttc

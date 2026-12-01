@@ -13,7 +13,7 @@ class RainbowStyle:
 
     def __init__(self, W, H, fps, args):
         self.W, self.H, self.fps, self.args = W, H, fps, args
-        self.U = H / 1080
+        self.U = min(W, H) / 1080
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         ang = np.arctan2(xx - W / 2, -(yy - H / 2))
         self.hue_base = (ang / (2 * np.pi) * 180) % 180

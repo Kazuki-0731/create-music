@@ -1,0 +1,18 @@
+# 圧縮済みの最終成果物だけを Git LFS で管理する。
+# 生の音源・動画・参考画像は .gitignore で除外してLFSには載せないこと。
+#
+# 対象:
+# - tracks/**/*.jpg : サムネ、背景、バナー等の圧縮済み画像
+# - tracks/**/*.mp4 : YouTube向けに圧縮済みの書き出し動画（コミットする場合のみ）
+# - assets/backgrounds/**/*.jpg : 共通背景素材
+# - assets/thumbnails/**/*.jpg : サムネテンプレ素材
+
+tracks/**/*.jpg          filter=lfs diff=lfs merge=lfs -text
+tracks/**/*.jpeg         filter=lfs diff=lfs merge=lfs -text
+tracks/**/*.png          filter=lfs diff=lfs merge=lfs -text
+tracks/**/*.webp         filter=lfs diff=lfs merge=lfs -text
+tracks/**/*.mp4          filter=lfs diff=lfs merge=lfs -text
+tracks/**/*.webm         filter=lfs diff=lfs merge=lfs -text
+assets/backgrounds/**    filter=lfs diff=lfs merge=lfs -text
+assets/thumbnails/**     filter=lfs diff=lfs merge=lfs -text
+assets/overlays/**/*.mov filter=lfs diff=lfs merge=lfs -text
