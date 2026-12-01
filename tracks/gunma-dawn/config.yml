@@ -1,0 +1,9 @@
+# Gunmaの夜明け: 参考画像（AI生成）をベースに、森の洞窟から見る夜明け・原住民族の宴
+# 本編背景にはタイトルが焼き込まれているので、CLIの --title は使わない。
+style: neon
+color: "#ffcc85"        # 夜明けの暖色（スペクトラムが光の円に）
+bg: tracks/gunma-dawn/bg_cave.jpg
+bg-dim: 0.85
+size: 1920x1080
+fps: 30
+glow: 0.6
