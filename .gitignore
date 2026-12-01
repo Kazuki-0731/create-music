@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- 音源・動画（巨大なので基本 ignore） ---
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.aif
+*.m4a
+*.ogg
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# --- tracks/ 配下のレンダリング結果 ---
+tracks/**/out/
+tracks/**/source.*
+
+# --- 大きな素材（必要なら LFS 検討） ---
+assets/overlays/*.mov
+assets/fonts/*.ttf
+assets/fonts/*.ttc
+assets/fonts/*.otf
+!assets/fonts/README.md
